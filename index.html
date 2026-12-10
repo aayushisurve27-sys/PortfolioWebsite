@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayushi's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Constant Top Taskbar -->
+  <header class="taskbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6afc6add5a45f5cdab278d08_WhatsApp%20Image%202026-11-17%20at%208.25.12%20PM.jpeg" alt="Portfolio Logo" />
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about-me">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact-me">Contact</a>
+      </nav>
+      <a href="#home" class="btn-dark">GET STARTED</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="section">
+      <div class="container split-layout">
+        <div class="split-text">
+          <h1>Aayushi's<br />Portfolio</h1>
+          <p>A space for ideas, experiments and visual stories.</p>
+          <p>From bold concepts to thoughtful details, explore a collection of projects that reflect my curiosity, creativity and approach to design.</p>
+          <p>Take a look around!</p>
+        </div>
+        <div class="split-image">
+          <img class="sketchbook-img" src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6afa6ae3ab667b18bb4b02b7_image-removebg-preview.png" alt="Creative Portfolio Sketchbook" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me" class="section">
+      <div class="container split-layout">
+        <div class="split-text">
+          <h2>Hello I'm<br />Aayushi!</h2>
+          <p>
+            A communication design student interested in visual storytelling, typography, and thoughtful design. 
+            I enjoy turning ideas into engaging visual experiences across editorial, branding, and advertising, 
+            while constantly exploring new ways to communicate through design.
+          </p>
+          <div class="badges">
+            <span class="badge-dark">
+              <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6afa693edb9cbf45b12cadbf_location-pointer-svgrepo-com.svg" alt="Location" />
+              MUMBAI
+            </span>
+            <span class="badge-dark">
+              <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6afa68b84244ad184d2ced36_graduation-cap-svgrepo-com.svg" alt="Education" />
+              SY BDES
+            </span>
+          </div>
+        </div>
+        <div class="split-image">
+          <img class="poster-img" src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6afa6604c4085780d56da5f0_WhatsApp%20Image%202026-11-16%20at%207.39.47%20AM.jpeg" alt="Say Hi to Miss Aayushi Surve" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Projects</h2>
+          <p>A growing collection of creative explorations, thoughtful concepts and experiments that reflect my journey through design.</p>
+        </div>
+
+        <!-- Slide 1 (First 3 Projects) -->
+        <div id="slide-1" class="projects-grid">
+          <article class="project-card">
+            <img src="https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124af1aa12aadf_placeholder%201.svg" alt="Erase Me" />
+            <div class="card-body">
+              <h3>ERASE ME</h3>
+              <p>Mystery meets visual design.</p>
+              <a href="projects.html#1" class="card-link">Print Collateral</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124af1aa12aadf_placeholder%201.svg" alt="Campaign Design" />
+            <div class="card-body">
+              <h3>CAMPAIGN DESIGN</h3>
+              <p>An experiment in styling.</p>
+              <a href="projects.html#2" class="card-link">Photos</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124af1aa12aadf_placeholder%201.svg" alt="Rio's Trip to Space" />
+            <div class="card-body">
+              <h3>RIO'S TRIP TO SPACE</h3>
+              <p>Bringing stories to life.</p>
+              <a href="projects.html#3" class="card-link">Children's Book</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Slide 2 (Next 3 Projects - Hidden until dot 2 is clicked) -->
+        <div id="slide-2" class="projects-grid hidden">
+          <article class="project-card">
+            <img src="https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124af1aa12aadf_placeholder%201.svg" alt="Concept in Form" />
+            <div class="card-body">
+              <h3>CONCEPT IN FORM</h3>
+              <p>Abstract to tangible.</p>
+              <a href="projects.html#5" class="card-link">Model</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124af1aa12aadf_placeholder%201.svg" alt="Storytelling" />
+            <div class="card-body">
+              <h3>STORYTELLING</h3>
+              <p>Story in frames.</p>
+              <a href="projects.html#4" class="card-link">Storyboarding</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124af1aa12aadf_placeholder%201.svg" alt="Article" />
+            <div class="card-body">
+              <h3>ARTICLE</h3>
+              <p>Editorial of observations.</p>
+              <a href="projects.html#6" class="card-link">Article</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+          <button class="dot active" onclick="showSlide(1)" aria-label="Slide 1"></button>
+          <button class="dot" onclick="showSlide(2)" aria-label="Slide 2"></button>
+        </div>
+
+        <!-- View All Projects Button -->
+        <div class="center-cta">
+          <a href="projects.html" class="btn-grey">View all projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Design Skills and<br />Software Proficiency</h2>
+          <p class="subtitle">Curious. Create. Learn</p>
+        </div>
+
+        <div class="skills-split">
+          <div class="skills-text">
+            <p>Typography</p>
+            <p>Layout and Compositions,</p>
+            <p>Ideations and Research,</p>
+            <p>Storytelling,</p>
+            <p>Poster and Editorial Design,</p>
+            <p>Illustrations,</p>
+            <p>Photography Campaigns</p>
+          </div>
+
+          <div class="software-grid">
+            <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6af9e3904ea199d98c9affa5_Adobe_Photoshop_CC_icon.svg" alt="Adobe Photoshop" />
+            <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6af9e3904ea199d98c9affa8_Adobe_Premiere_Pro_CC_icon.svg" alt="Adobe Premiere Pro" />
+            <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6af9e3904ea199d98c9affa9_canva-icon.svg" alt="Canva" />
+            <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6af9e3904ea199d98c9affa7_Adobe_Illustrator_CC_icon.svg" alt="Adobe Illustrator" />
+            <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6af9e3904ea199d98c9affa6_Adobe_InDesign_CC_icon.svg" alt="Adobe InDesign" />
+            <img src="https://cdn.prod.website-files.com/6af9d7b72fd702ecb69cfd34/6af9e3904ea199d98c9affaa_figma-icon.svg" alt="Figma" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Contact Section -->
+    <section id="contact-me" class="section contact-section">
+      <div class="container">
+        <h2>Have a project?<br />Let's connect!</h2>
+        <div class="contact-details">
+          <p><a href="tel:+918657527714">+91 8657527714</a></p>
+          <p><a href="mailto:aayushisurve27@gmail.com">aayushisurve27@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <hr class="section-divider" />
+
+  <!-- Bottom Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about-me">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact-me">Contact Me</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tiny script for the 2-dot project slider -->
+  <script>
+    function showSlide(slideNumber) {
+      document.getElementById('slide-1').classList.toggle('hidden', slideNumber !== 1);
+      document.getElementById('slide-2').classList.toggle('hidden', slideNumber !== 2);
+      const dots = document.querySelectorAll('.dot');
+      dots[0].classList.toggle('active', slideNumber === 1);
+      dots[1].classList.toggle('active', slideNumber === 2);
+    }
+  </script>
+
+</body>
+</html>
