@@ -1,0 +1,642 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f5f7fa;
+  color: #2b2d30;
+  line-height: 1.65;
+}
+
+h1, h2 {
+  font-family: 'Merriweather', Georgia, serif;
+  color: #333333;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Constant Top Taskbar */
+.taskbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #f5f7fa;
+  padding: 16px 0;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand img {
+  height: 58px;
+  width: auto;
+  background: #ffffff;
+  padding: 4px 12px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2328;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
+.btn-dark {
+  background-color: #1c1e21;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  padding: 16px 32px;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+
+.btn-dark:hover {
+  background-color: #34383d;
+}
+
+/* Sections */
+.section {
+  padding: 90px 0;
+  scroll-margin-top: 90px;
+}
+
+.section-divider {
+  border: none;
+  border-top: 1px solid #e2e6ec;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Hero & About Split Layout */
+.split-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.split-text {
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.split-text h1 {
+  font-size: 50px;
+  margin-bottom: 24px;
+}
+
+.split-text h2 {
+  font-size: 46px;
+  margin-bottom: 24px;
+}
+
+.split-text p {
+  font-size: 16px;
+  color: #3a3f45;
+  margin-bottom: 18px;
+}
+
+.sketchbook-img {
+  background: #ffffff;
+  padding: 20px 32px;
+  border-radius: 6px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  margin: 0 auto;
+}
+
+.poster-img {
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Badges (MUMBAI & SY BDES) */
+.badges {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.badge-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #1c1e21;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 12px 22px;
+}
+
+.badge-dark img {
+  width: 22px;
+  height: 22px;
+  filter: invert(1);
+}
+
+/* Section Headers */
+.section-header {
+  text-align: center;
+  max-width: 660px;
+  margin: 0 auto 56px;
+}
+
+.section-header h2 {
+  font-size: 46px;
+  margin-bottom: 16px;
+}
+
+.section-header p {
+  font-size: 15px;
+  color: #4a5058;
+}
+
+.subtitle {
+  font-size: 18px !important;
+  color: #2b2d30 !important;
+  margin-top: 12px;
+}
+
+/* Projects Section */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+
+.hidden {
+  display: none;
+}
+
+.project-card {
+  background: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.4) brightness(0.45);
+}
+
+.card-body {
+  padding: 24px 20px 28px;
+}
+
+.card-body h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #2b2d30;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 13px;
+  color: #555b64;
+  margin-bottom: 24px;
+}
+
+.card-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2b2d30;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background-color: #cbd2d9;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #1c1e21;
+}
+
+.center-cta {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.btn-grey {
+  display: inline-block;
+  background-color: #7d7d7d;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 24px;
+}
+
+.btn-grey:hover {
+  background-color: #636363;
+}
+
+/* Skills Section */
+.skills-split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 48px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.skills-text p {
+  font-size: 22px;
+  line-height: 1.55;
+  color: #5c3317;
+  font-weight: 400;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 84px);
+  gap: 16px;
+  justify-content: center;
+}
+
+.software-grid img {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+/* Contact Section */
+.contact-section {
+  text-align: center;
+  padding: 100px 0;
+}
+
+.contact-section h2 {
+  font-size: 46px;
+  margin-bottom: 24px;
+}
+
+.contact-details p {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2b2d30;
+  margin-bottom: 4px;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background-color: #ffffff;
+  padding: 40px 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2328;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+/* Projects Page Taskbar & Sections */
+.projects-taskbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #a6a6a6;
+  padding: 18px 0;
+}
+
+.projects-nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.projects-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.projects-nav-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1c1e21;
+}
+
+.projects-nav-links a:hover {
+  text-decoration: underline;
+}
+
+.projects-page-main {
+  background-color: #ffffff;
+}
+
+.project-detail-section {
+  padding: 84px 0;
+  scroll-margin-top: 84px;
+}
+
+.alt-project-bg {
+  background-color: #f5f7fa;
+}
+
+.narrow-container {
+  max-width: 960px;
+}
+
+.project-intro-center {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 48px;
+}
+
+.project-intro-center h2 {
+  font-size: 44px;
+  margin-bottom: 12px;
+}
+
+.project-tagline {
+  font-size: 14px;
+  color: #555b64;
+  margin-bottom: 20px;
+}
+
+.project-body-copy {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3a3f45;
+}
+
+.two-col-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 36px;
+}
+
+.media-item {
+  text-align: center;
+}
+
+.media-item img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.media-item figcaption {
+  margin-top: 12px;
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1c1e21;
+}
+
+/* Project 2: Photography Campaigns */
+.campaign-split {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.campaign-info h2 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.campaign-meta {
+  list-style: none;
+  margin-top: 24px;
+  font-size: 13px;
+  color: #3a3f45;
+  line-height: 2;
+}
+
+.campaign-photos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.campaign-photos-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* Project 3: Rio's Trip to Space */
+.space-cover {
+  max-width: 560px;
+  margin: 0 auto 36px;
+}
+
+.space-cover img {
+  width: 100%;
+  height: auto;
+}
+
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.space-pages-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+.space-page-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.carousel-btn {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Project 4: Storytelling in Frames */
+.storyboard-split {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.storyboard-info h2 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.storyboard-slider-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.storyboard-slider-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.storyboard-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+.storyboard-pair img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+
+.storyboard-pair img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Project 6: Mumbaai Chi Local */
+.three-col-editorial {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.three-col-editorial img {
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  .split-layout,
+  .skills-split,
+  .two-col-media,
+  .campaign-split,
+  .campaign-photos-grid,
+  .space-pages-row,
+  .storyboard-split,
+  .storyboard-pair,
+  .three-col-editorial {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .badges {
+    justify-content: center;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }
+  /* Fix hidden storyboard slides */
+.storyboard-pair.hidden {
+    display: none !important;
+}
+}
